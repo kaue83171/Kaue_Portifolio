@@ -19,7 +19,7 @@ const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'],
     icon: 'web',
     link: 'https://github.com/kaue83171/caverna-escalada',
-    demo: 'https://caverna-escalada.vercel.app',
+    demo: 'https://cavernaescalada.vercel.app/',
     featured: true
   },
   {
@@ -38,8 +38,8 @@ const projects = [
     description: 'Sistema de gestão completo para pet shop: agendamento banho/tosa, cadastro pets/clientes, controle de estoque, vendas e relatórios gerenciais.',
     tech: ['Python', 'Django', 'SQLite', 'Bootstrap', 'Chart.js'],
     icon: 'tool',
-    link: 'https://github.com/kaue83171/marcao-pet-shop',
-    demo: 'https://marcao-pet-shop.onrender.com',
+    link: 'https://marcao-pet-shop.vercel.app/',
+    demo: 'https://marcao-pet-shop.vercel.app/',
     featured: false
   },
   {
@@ -191,7 +191,8 @@ function animateCounters() {
     function update(now) {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.floor(target * eased).toLocaleString();
+      // Exibe os valores sem separador de milhar (ex.: 2025, não 2.025).
+      el.textContent = Math.floor(target * eased).toString();
       if (progress < 1) requestAnimationFrame(update);
     }
     requestAnimationFrame(update);
