@@ -3,22 +3,12 @@
 // ===== DATA =====
 const projects = [
   {
-    id: 'barbearia-bom-jesus',
-    name: 'Barbearia Bom Jesus',
-    description: 'Site institucional para barbearia com agendamento online, galeria de cortes, equipe de barbeiros e sistema de fidelidade. Design moderno e responsivo.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'React', 'Firebase'],
-    icon: 'web',
-    link: 'https://github.com/kaue83171/Projeto_barbearia_bom_jesus',
-    demo: 'https://barbearia-bom-jesus.vercel.app',
-    featured: true
-  },
-  {
     id: 'caverna-escalada',
     name: 'Caverna Escalada',
     description: 'Site para academia de escalada com sistema de planos, aulas, instrutores, galeria de vias e blog. Foco em conversão e experiência mobile.',
     tech: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'],
     icon: 'web',
-    link: 'https://github.com/kaue83171/caverna-escalada',
+    link: null,
     demo: 'https://cavernaescalada.vercel.app/',
     featured: true
   },
@@ -28,7 +18,7 @@ const projects = [
     description: 'Site para clínica de fisioterapia com agendamento de consultas, equipe especializada, tratamentos, depoimentos e integração WhatsApp.',
     tech: ['HTML', 'CSS', 'JavaScript', 'React', 'EmailJS'],
     icon: 'web',
-    link: 'https://github.com/kaue83171/fisio-luz',
+    link: null,
     demo: 'https://fisio-luz.vercel.app',
     featured: true
   },
@@ -38,30 +28,10 @@ const projects = [
     description: 'Sistema de gestão completo para pet shop: agendamento banho/tosa, cadastro pets/clientes, controle de estoque, vendas e relatórios gerenciais.',
     tech: ['Python', 'Django', 'SQLite', 'Bootstrap', 'Chart.js'],
     icon: 'tool',
-    link: 'https://marcao-pet-shop.vercel.app/',
+    link: null,
     demo: 'https://marcao-pet-shop.vercel.app/',
     featured: false
   },
-  {
-    id: 'truco-online',
-    name: 'Truco Online',
-    description: 'Versão web do clássico jogo de Truco Paulista. Partidas em tempo real, sistema de convites, chat e ranking de jogadores.',
-    tech: ['JavaScript', 'Node.js', 'Socket.io', 'Express'],
-    icon: 'game',
-    link: 'https://github.com/kaue83171/Truco-Online',
-    demo: null,
-    featured: false
-  },
-  {
-    id: 'aulas-web',
-    name: 'Aulas de Desenvolvimento Web',
-    description: 'Coleção de exercícios e projetos práticos das aulas de Laboratório de Desenvolvimento Web. Fundamentos de HTML, CSS, JavaScript e frameworks modernos.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'React'],
-    icon: 'web',
-    link: 'https://github.com/kaue83171/Aulas-de-Desenvolvimento-Web',
-    demo: null,
-    featured: false
-  }
 ];
 
 const skills = [
@@ -219,9 +189,9 @@ projects.forEach((project, index) => {
     <div class="project-header">
       <div class="project-icon ${project.icon}">${icons[project.icon]}</div>
       <div class="project-links">
-        <a href="${project.link}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver código no GitHub">
+        ${project.link ? `<a href="${project.link}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver código no GitHub">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-        </a>
+        </a>` : ''}
         ${project.demo ? `<a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver demo">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
         </a>` : ''}
